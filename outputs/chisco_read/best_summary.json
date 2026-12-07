@@ -1,0 +1,5 @@
+{
+  "best_epoch": 9,
+  "best_acc": 0.0,
+  "best_ckpt_path": "outputs/chisco_read\\eval_embeddings\\best_by_matching_acc.pth"
+}

@@ -16,5 +16,3 @@ venv/
 # Local dataset checkout (https://github.com/zhangzihan-is-good/Chisco)
 datasets/Chisco/
 
-# Generated training artifacts and model weights
-outputs/
