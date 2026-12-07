@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 2.0445096669089757,
+      "loss_ce": 0.2959782291455284,
+      "loss_cos": 0.7926391922775955,
+      "loss_rep": 3.620998429797394e-06,
+      "loss_sent": 0.32741404835050897,
+      "loss_sentence_mode": 0.21472448115371814,
+      "loss_subjectivity": 0.13364373032494756,
+      "loss_semantic_focus": 0.2801063706637196
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3947784810126582,
+      "loss": 1.8965409983759616,
+      "loss_ce_unscaled": 0.27391062167626395,
+      "loss_cos_unscaled": 0.6952751603307603,
+      "loss_rep_unscaled": 3.2442099862674708e-06,
+      "loss_sent_unscaled": 0.30449924174743365,
+      "loss_sentence_mode_unscaled": 0.21674588388657268,
+      "loss_subjectivity_unscaled": 0.12999016093679622,
+      "loss_semantic_focus_unscaled": 0.27611668558814856,
+      "matching_accuracy": 0.1037392138063279,
+      "mean_cosine": 0.30530185281864564,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 1,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.9034850309899383,
+      "loss_ce": 0.28743831712716644,
+      "loss_cos": 0.6844273182740166,
+      "loss_rep": 6.053731908650661e-06,
+      "loss_sent": 0.3054498989865711,
+      "loss_sentence_mode": 0.21371886486313352,
+      "loss_subjectivity": 0.13213390064009517,
+      "loss_semantic_focus": 0.2803106755976508
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3362341772151899,
+      "loss": 1.847159251648446,
+      "loss_ce_unscaled": 0.27151908659482304,
+      "loss_cos_unscaled": 0.6510833479181121,
+      "loss_rep_unscaled": 6.819622458236534e-06,
+      "loss_sent_unscaled": 0.30240134423292137,
+      "loss_sentence_mode_unscaled": 0.2149977939604204,
+      "loss_subjectivity_unscaled": 0.13017925280558912,
+      "loss_semantic_focus_unscaled": 0.2769716065141219,
+      "matching_accuracy": 0.10546500479386385,
+      "mean_cosine": 0.34932011734561347,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.892447903608586,
+      "loss_ce": 0.29568394299872053,
+      "loss_cos": 0.6706728289365002,
+      "loss_rep": 7.880149620774272e-06,
+      "loss_sent": 0.30416994232840094,
+      "loss_sentence_mode": 0.21115643792213734,
+      "loss_subjectivity": 0.13185561002738222,
+      "loss_semantic_focus": 0.2789012657963578
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3947784810126582,
+      "loss": 1.8856398652001247,
+      "loss_ce_unscaled": 0.31773889121375504,
+      "loss_cos_unscaled": 0.6407020408895951,
+      "loss_rep_unscaled": 8.974095836964796e-06,
+      "loss_sent_unscaled": 0.30229118805897387,
+      "loss_sentence_mode_unscaled": 0.2148748967277853,
+      "loss_subjectivity_unscaled": 0.12832104414701462,
+      "loss_semantic_focus_unscaled": 0.2817028300671638,
+      "matching_accuracy": 0.11601150527325024,
+      "mean_cosine": 0.3597764914600292,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.8885465500055785,
+      "loss_ce": 0.2965141549179408,
+      "loss_cos": 0.6673917385159581,
+      "loss_rep": 9.466474938097914e-06,
+      "loss_sent": 0.3039869916209071,
+      "loss_sentence_mode": 0.21116892464003761,
+      "loss_subjectivity": 0.13157909952846755,
+      "loss_semantic_focus": 0.2778961761492242
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3362341772151899,
+      "loss": 1.8575506972275848,
+      "loss_ce_unscaled": 0.29181732275063477,
+      "loss_cos_unscaled": 0.6425105348418031,
+      "loss_rep_unscaled": 9.155151727537497e-06,
+      "loss_sent_unscaled": 0.30184331988986535,
+      "loss_sentence_mode_unscaled": 0.21542440892397602,
+      "loss_subjectivity_unscaled": 0.12817154683267015,
+      "loss_semantic_focus_unscaled": 0.27777440883690796,
+      "matching_accuracy": 0.11601150527325024,
+      "mean_cosine": 0.3579092592766882,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.8818782732801038,
+      "loss_ce": 0.2961315700478876,
+      "loss_cos": 0.6616742214205947,
+      "loss_rep": 8.822862407281677e-06,
+      "loss_sent": 0.3037345230196067,
+      "loss_sentence_mode": 0.2115734478285075,
+      "loss_subjectivity": 0.13195925759349222,
+      "loss_semantic_focus": 0.2767964281453197
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3947784810126582,
+      "loss": 1.891749326105214,
+      "loss_ce_unscaled": 0.33260149951977064,
+      "loss_cos_unscaled": 0.6324263780931884,
+      "loss_rep_unscaled": 9.306259402411008e-06,
+      "loss_sent_unscaled": 0.30204301808453815,
+      "loss_sentence_mode_unscaled": 0.2166231197269657,
+      "loss_subjectivity_unscaled": 0.12906561499532265,
+      "loss_semantic_focus_unscaled": 0.27898038942602615,
+      "matching_accuracy": 0.11601150527325024,
+      "mean_cosine": 0.36813927545863456,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.8816603000524343,
+      "loss_ce": 0.30627683610011525,
+      "loss_cos": 0.6520595763273944,
+      "loss_rep": 8.41075852424177e-06,
+      "loss_sent": 0.3036554272726801,
+      "loss_sentence_mode": 0.21054053076593823,
+      "loss_subjectivity": 0.13165124417117938,
+      "loss_semantic_focus": 0.2774682763209297
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3829113924050633,
+      "loss": 1.864352050608512,
+      "loss_ce_unscaled": 0.30288544466978384,
+      "loss_cos_unscaled": 0.6344263334817524,
+      "loss_rep_unscaled": 1.0203292892779419e-05,
+      "loss_sent_unscaled": 0.30182751334166225,
+      "loss_sentence_mode_unscaled": 0.2204170996629739,
+      "loss_subjectivity_unscaled": 0.12813522562950472,
+      "loss_semantic_focus_unscaled": 0.2766502305299421,
+      "matching_accuracy": 0.11601150527325024,
+      "mean_cosine": 0.36613833696781833,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.8774092500232806,
+      "loss_ce": 0.3071198746609918,
+      "loss_cos": 0.6485377563540958,
+      "loss_rep": 8.941772917587456e-06,
+      "loss_sent": 0.3033270783171393,
+      "loss_sentence_mode": 0.21073995549770796,
+      "loss_subjectivity": 0.13089598875816227,
+      "loss_semantic_focus": 0.27677965341465266
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3362341772151899,
+      "loss": 1.8518995561846363,
+      "loss_ce_unscaled": 0.2936720768862133,
+      "loss_cos_unscaled": 0.6331460332568688,
+      "loss_rep_unscaled": 1.038793045407584e-05,
+      "loss_sent_unscaled": 0.30183859075172037,
+      "loss_sentence_mode_unscaled": 0.21503554897595056,
+      "loss_subjectivity_unscaled": 0.1303017069644566,
+      "loss_semantic_focus_unscaled": 0.2778952114189727,
+      "matching_accuracy": 0.10546500479386385,
+      "mean_cosine": 0.36744521890374315,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "lr": 9.999999999999957e-05,
+      "loss": 1.8812209210595134,
+      "loss_ce": 0.31179578056097795,
+      "loss_cos": 0.6480960740537122,
+      "loss_rep": 8.954069361259247e-06,
+      "loss_sent": 0.3034138299069604,
+      "loss_sentence_mode": 0.21018164921132698,
+      "loss_subjectivity": 0.13116021720255303,
+      "loss_semantic_focus": 0.27656441888625216
+    },
+    "val": {
+      "sentence_mode_acc": 0.6099683544303798,
+      "subjectivity_acc": 0.6606012658227848,
+      "semantic_focus_acc": 0.3362341772151899,
+      "loss": 1.8487032622337025,
+      "loss_ce_unscaled": 0.29395780193654797,
+      "loss_cos_unscaled": 0.6310341667525375,
+      "loss_rep_unscaled": 1.0610348482846866e-05,
+      "loss_sent_unscaled": 0.3018297903899905,
+      "loss_sentence_mode_unscaled": 0.21522955681327022,
+      "loss_subjectivity_unscaled": 0.1282380634470831,
+      "loss_semantic_focus_unscaled": 0.2784032725457904,
+      "matching_accuracy": 0.10546500479386385,
+      "mean_cosine": 0.3695316360995465,
+      "avg_unused_queries": 3.8354632587859423
+    }
+  }
+]

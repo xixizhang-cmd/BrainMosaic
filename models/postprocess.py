@@ -53,6 +53,9 @@ class PostProcess:
             else:
                 keep_mask = (top1_sim > self.cos_threshold)
 
+            # query 0 是句子级语义槽，不参与词级匹配，也不应作为词候选输出
+            keep_mask[0] = False
+
             keep_idx = torch.nonzero(keep_mask, as_tuple=False).squeeze(1)       
             M = int(keep_idx.numel())
 

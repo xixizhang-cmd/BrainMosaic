@@ -1,0 +1,5 @@
+{
+  "best_epoch": 5,
+  "best_acc": 0.11601150527325024,
+  "best_ckpt_path": "outputs/chisco_infonce_off\\eval_embeddings\\best_by_matching_acc.pth"
+}

@@ -99,7 +99,9 @@ class SetCriterion(nn.Module):
         target_classes = src_logits.new_full((B, N), 0, dtype=torch.long)
         for b, (src_idx, tgt_idx) in enumerate(indices):
             target_classes[b, src_idx] = 1
-        loss_ce = F.cross_entropy(src_logits.transpose(1, 2), target_classes,
+        # query 0 是句子级语义槽，不参与词级匹配，
+        # 也不应被当作 no-object 监督（其分类输出无意义）→ 从 CE 中剔除
+        loss_ce = F.cross_entropy(src_logits[:, 1:].transpose(1, 2), target_classes[:, 1:],
                                   weight=self.empty_weight)
         return {"loss_ce": loss_ce * self.lambda_cls}
 
@@ -195,6 +197,7 @@ class SetCriterion(nn.Module):
         device = pred.device
 
         empty_mask = torch.ones(B, N, dtype=torch.bool, device=device)
+        empty_mask[:, 0] = False          # query 0 是句子槽，不是空词槽，不参与排斥
         for b, (src_idx, _) in enumerate(indices):
             if len(src_idx) > 0:
                 idx = torch.as_tensor(src_idx, dtype=torch.long, device=device)

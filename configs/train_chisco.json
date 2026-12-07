@@ -52,9 +52,9 @@
     "cos_threshold": 0.7
   },
   "loss": {
-    "embed_loss": "both",
+    "embed_loss": "cosine",
     "tau": 0.07,
-    "lambda_infonce": 0.2,
+    "lambda_infonce": 0.0,
     "lambda_cos": 1.0,
     "lambda_sent": 0.2,
     "lambda_cls": 1.0,

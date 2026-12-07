@@ -152,29 +152,40 @@ def evaluate(model, criterion, postprocessors, data_loader, device,
                 global_idx += 1
 
         loss_dict = criterion(outputs, epoch, targets)
-        weight_dict = getattr(criterion, "weight_dict", {})
         loss_dict_reduced = utils.reduce_dict(loss_dict)
-        loss_scaled   = {k: loss_dict_reduced[k] * weight_dict[k] for k in loss_dict_reduced if k in weight_dict}
-        loss_unscaled = {f"{k}_unscaled": v for k, v in loss_dict_reduced.items()}
-        metric_logger.update(loss=sum(loss_scaled.values()) if loss_scaled else 0.0,
-                             **loss_scaled, **loss_unscaled)
+
+        metric_logger.update(
+            loss=sum(v.item() for v in loss_dict_reduced.values()),
+            **{
+                f"{k}_unscaled": v
+                for k, v in loss_dict_reduced.items()
+            }
+        )
         
         indices = criterion.matcher(outputs, epoch, targets)
         B = outputs["pred_embeddings"].shape[0]
         Q = outputs["pred_embeddings"].shape[1]
         for i, (src_idx, tgt_idx) in enumerate(indices):
+
+            # 每个样本的所有 GT 都应计入分母
+            total_gt_labels += targets[i]["word_embeddings"].shape[0]
+
             if len(src_idx) == 0 or len(tgt_idx) == 0:
                 total_unused_queries += Q
                 continue
-            pred_embed = outputs["pred_embeddings"][i][src_idx]
-            gt_embed   = targets[i]["word_embeddings"][tgt_idx]
-            cosine_sim = F.cosine_similarity(pred_embed, gt_embed, dim=-1)
 
-            total_cosine  += cosine_sim.sum().item()
+            pred_embed = outputs["pred_embeddings"][i][src_idx]
+            gt_embed = targets[i]["word_embeddings"][tgt_idx]
+
+            cosine_sim = F.cosine_similarity(
+                pred_embed, gt_embed, dim=-1
+            )
+
+            total_cosine += cosine_sim.sum().item()
             total_matched += cosine_sim.numel()
             total_correct += (cosine_sim > 0.80).sum().item()
-            total_gt_labels += targets[i]["word_embeddings"].shape[0]
-            total_unused_queries += (Q - len(src_idx))
+
+            total_unused_queries += Q - len(src_idx)
 
         samples_processed += B
 
