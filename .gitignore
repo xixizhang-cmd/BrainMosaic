@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# virtual env
+venv/
+.env/
+
+# Mac
+.DS_Store
+
+# IDE / agent workspace
+.idea/
+.codebuddy/
+
+# Local dataset checkout (https://github.com/zhangzihan-is-good/Chisco)
+datasets/Chisco/
+
+# Generated training artifacts and model weights
+outputs/

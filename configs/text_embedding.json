@@ -1,0 +1,20 @@
+{
+  "model": {
+    "name_or_path": "Qwen/Qwen3-Embedding-0.6B"
+  },
+  "runtime": {
+    "device": "cpu",
+    "batch_size": 16,
+    "max_length": 64,
+    "truncate_dim": 256
+  },
+  "inputs": {
+    "sentences_file": "datasets/Chisco/textdataset/segmented/segmentation.json",
+    "sentence_col": "sentence",
+    "tokens_file": "datasets/Chisco/textdataset/token_explanations.json",
+    "token_key_col": "key",
+    "token_explanation_col": "explanation",
+    "use_expansion_text": true
+  },
+  "output_dir": "datasets/Chisco/text_assets"
+}

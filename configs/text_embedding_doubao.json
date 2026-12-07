@@ -1,0 +1,24 @@
+{
+  "model": {
+    "endpoint": "https://ark.cn-beijing.volces.com/api/v3/embeddings/multimodal",
+    "model": "ep-20261203211059-jqzlq",
+    "api_key_env": "ARK_API_KEY"
+  },
+  "runtime": {
+    "jobs": 16,
+    "truncate_dim": 512,
+    "dimensions": 1024,
+    "timeout_sec": 60,
+    "retries": 5
+  },
+  "inputs": {
+    "sentences_file": "datasets/Chisco/textdataset/segmented/segmentation.json",
+    "sentence_col": "sentence",
+    "tokens_file": "datasets/Chisco/textdataset/token_explanations.json",
+    "token_key_col": "key",
+    "token_explanation_col": "explanation",
+    "use_expansion_text": true,
+    "concat_key": true
+  },
+  "output_dir": "datasets/Chisco/text_assets_doubao_noinstr"
+}
